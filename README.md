@@ -1,0 +1,1 @@
+This project is a Python GUI Age Calculator developed in PyCharm using tkinter. It allows users to input their name and birthdate to calculate their age in years. It uses datetime for calculations and tkinter for the interface. Libraries used include tkinter and datetime
